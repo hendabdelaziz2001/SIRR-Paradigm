@@ -1,0 +1,14 @@
+{
+  "title": "SIRR-Paradigm: task, acquisition and validation code for the SIRR deception protocol",
+  "upload_type": "software",
+  "description": "<p>Code and stimuli for SIRR (Synchronized Integrated Recording with Role-based Responding), a laboratory protocol for recording deceptive and truthful spoken answers that participants choose themselves, with EEG, ECG, skin conductance, facial video and audio recorded on two computers synchronized with the Lab Streaming Layer.</p><p>Contents: the PsychoPy task and acquisition modules used for data collection, scripts that check synchronization and data integrity of each recording, and the two AI-generated stimulus videos. The code is released under the MIT licence; the two stimulus videos are released under CC BY 4.0. No participant data are included.</p>",
+  "creators": [
+    {"name": "Fayed, Hend Abdelaziz", "affiliation": "Ain Shams University", "orcid": "0009-0008-0412-8016"},
+    {"name": "Awad, Mohammed Ibrahim", "affiliation": "Ain Shams University"},
+    {"name": "Elbokl, Ahmed Mohamed", "affiliation": "Ain Shams University"},
+    {"name": "Emara, Tamer H.", "affiliation": "Ain Shams University"},
+    {"name": "Hamdy Abdelhafiz, Mohamed", "affiliation": "Ain Shams University"}
+  ],
+  "license": "MIT",
+  "keywords": ["deception", "EEG", "Lab Streaming Layer", "multimodal recording", "PsychoPy", "psychophysiology"]
+}
